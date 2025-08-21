@@ -1,0 +1,19 @@
+{
+    "nome": "Franz Liszt",
+    "album": "Études d'Exécution Transcendante, S. 139",
+    "style": "(Clássico)",
+    "price": "R$80,99",
+    "image": "<img src='img/Etudes_d’exécution_transcendante.png'width='400px' >",
+
+    "nome2": "Franz Liszt",
+    "album2": "Grandes études de Paganini , S. 141",
+    "style2": "(Clássico)",
+    "price2": "R$80,99",
+    "image2": "<img src='img/étudesPaganini.jpg'width='400px' >",
+
+    "nome3": "Franz Liszt",
+    "album3": "Hungarian Rhapsody nº2",
+    "style3": "(Clássico)",
+    "price3": "R$80,99",
+    "image3": "<img src='img/hungarianRhapsodyN2.jpg'width='400px' >"
+}
