@@ -26,10 +26,12 @@ function trocarItem(valor) {
 }
 
 function compra() {
-    console.log("Parabéns! Você comprou o item " + indiceAtual)
+    indiceAtual++
+    console.log("Parabéns! Você comprou o item " + indiceAtual )
     Swal.fire({
         title: "Comprou!",
         text: dados[indiceAtual].album,
         icon: "success"
     });
+    indiceAtual--
 }
