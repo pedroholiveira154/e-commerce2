@@ -1,6 +1,5 @@
 let dados = [];
 let indiceAtual = 0;
-
 // Carregar os dados do JSON
 fetch('dados.json').then(resposta => resposta.json()).then(corpo => {
         dados = [
@@ -10,6 +9,7 @@ fetch('dados.json').then(resposta => resposta.json()).then(corpo => {
         ];
 
         mostrarItem(indiceAtual);
+        console.log(dados)
     });
 
 function mostrarItem(indice) {
@@ -34,4 +34,5 @@ function compra() {
         icon: "success"
     });
     indiceAtual--
+
 }
